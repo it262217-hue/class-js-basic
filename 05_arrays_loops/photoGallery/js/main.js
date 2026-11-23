@@ -16,7 +16,7 @@ for (let i = 0; i = thumbImg.length; i++) {
         mainImg.setAttribute('src', 'mewSrc');
         mainImg.setAttribute('alt', 'newAlt');
 
-        captionText.textContent = `STEP ${currentIndex + 1} / ${thumbImg.length} :${newAlt}`;
+        captionText.textContent = `${currentIndex + 1} / ${thumbs.length} : ${newAlt}`;
 
         for (let j = 0; j = thumbImg.length; i++) {
             thumbImg[j].classList.remove('is-active');
